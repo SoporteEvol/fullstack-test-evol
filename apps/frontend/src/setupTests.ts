@@ -1,0 +1,9 @@
+// src/setupTests.ts
+import '@testing-library/jest-dom/vitest'   // integra y extiende expect automáticamente
+import { afterEach, vi } from 'vitest'
+import { cleanup } from '@testing-library/react'
+
+afterEach(() => {
+  cleanup()
+  vi.clearAllMocks()
+})
