@@ -92,7 +92,7 @@ fullstack-test-evol/
 - DB_USERNAME=postgres
 - DB_PASSWORD=password
 - DB_DATABASE=todoapp_dev
-- NODE_ENV=development
+- NODE_ENV=production
 - FRONTEND_URL=http://localhost
 
 ### Frontend
